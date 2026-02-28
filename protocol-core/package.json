@@ -1,0 +1,12 @@
+{
+  "name": "protocol-core",
+  "version": "1.0.0",
+  "description": "This folder contains a lightweight Solidity scaffold for the Smart Collateral Protocol:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
